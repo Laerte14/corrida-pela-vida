@@ -1,0 +1,16 @@
+services:
+  airflow:
+    build: .
+    image: corrida-airflow:1.0
+    command: standalone
+    user: "${AIRFLOW_UID:-50000}:0"
+    ports:
+      - "8080:8080"
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      SALT_SEGREDO: "${SALT_SEGREDO:?Crie o arquivo .env com SALT_SEGREDO=sua-frase}"
+      CORRIDA_ENTRADA: /opt/airflow/dados/entrada
+      CORRIDA_SAIDA: /opt/airflow/dados/saida
+    volumes:
+      - ./dags:/opt/airflow/dags
+      - ./dados:/opt/airflow/dados

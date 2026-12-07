@@ -1,0 +1,18 @@
+# Segredos
+.env
+
+# Dados pessoais (LGPD) - NUNCA subir
+*.xlsx
+*.xls
+*.db
+*.sqlite
+airflow/dados/entrada/*
+airflow/dados/saida/*
+!airflow/dados/entrada/.gitkeep
+!airflow/dados/saida/.gitkeep
+
+# Arquivos gerados
+logs/
+__pycache__/
+*.pyc
+*.pbix.bak

@@ -1,0 +1,87 @@
+{
+  "name": "Corrida Pela Vida - Escuro",
+  "dataColors": ["#F28C4B", "#4C9BE8", "#2EC4B6", "#E6B422", "#9B7FE6", "#E86A92", "#7FD1F5", "#B8C0CC"],
+  "background": "#16264A",
+  "foreground": "#E8ECF4",
+  "tableAccent": "#F28C4B",
+  "good": "#3DD68C",
+  "neutral": "#E6B422",
+  "bad": "#FF6B6B",
+  "maximum": "#F28C4B",
+  "center": "#6B5A8E",
+  "minimum": "#1B2E55",
+  "textClasses": {
+    "callout": {"fontSize": 28, "fontFace": "Segoe UI Semibold", "color": "#FFFFFF"},
+    "title": {"fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#E8ECF4"},
+    "header": {"fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#E8ECF4"},
+    "label": {"fontSize": 10, "fontFace": "Segoe UI", "color": "#AEB8CC"}
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{"show": true, "color": {"solid": {"color": "#16264A"}}, "transparency": 0}],
+        "border": [{"show": true, "color": {"solid": {"color": "#26406B"}}, "radius": 12}],
+        "dropShadow": [{"show": true, "color": {"solid": {"color": "#000000"}}, "position": "Outer", "preset": "BottomRight", "transparency": 70}],
+        "title": [{"show": true, "fontColor": {"solid": {"color": "#E8ECF4"}}, "fontSize": 12, "fontFamily": "Segoe UI Semibold"}],
+        "subTitle": [{"fontColor": {"solid": {"color": "#9AA6BD"}}, "fontSize": 10}],
+        "visualHeader": [{"foreground": {"solid": {"color": "#9AA6BD"}}, "background": {"solid": {"color": "#16264A"}}, "border": {"solid": {"color": "#16264A"}}}],
+        "categoryAxis": [{"labelColor": {"solid": {"color": "#AEB8CC"}}, "titleColor": {"solid": {"color": "#AEB8CC"}}, "gridlineColor": {"solid": {"color": "#26406B"}}}],
+        "valueAxis": [{"labelColor": {"solid": {"color": "#AEB8CC"}}, "titleColor": {"solid": {"color": "#AEB8CC"}}, "gridlineColor": {"solid": {"color": "#26406B"}}}],
+        "legend": [{"labelColor": {"solid": {"color": "#AEB8CC"}}}],
+        "labels": [{"color": {"solid": {"color": "#E8ECF4"}}}]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#0F1B33"}}, "transparency": 0}],
+        "outspace": [{"color": {"solid": {"color": "#0A1426"}}, "transparency": 0}]
+      }
+    },
+    "cardVisual": {
+      "*": {
+        "layout": [{"backgroundShow": true, "backgroundFillColor": {"solid": {"color": "#16264A"}}, "backgroundTransparency": 0}],
+        "cardCalloutArea": [{"show": true, "backgroundFillColor": {"solid": {"color": "#16264A"}}, "backgroundTransparency": 0}],
+        "value": [{"fontColor": {"solid": {"color": "#FFFFFF"}}, "fontSize": 28, "bold": true, "labelDisplayUnits": 1}],
+        "label": [{"fontColor": {"solid": {"color": "#AEB8CC"}}, "fontSize": 11}],
+        "accentBar": [{"show": true, "color": {"solid": {"color": "#F28C4B"}}, "position": "Left", "width": 5}],
+        "referenceLabelTitle": [{"titleFontColor": {"solid": {"color": "#9AA6BD"}}}],
+        "referenceLabelValue": [{"valueFontColor": {"solid": {"color": "#E8ECF4"}}}],
+        "referenceLabelDetail": [{"detailFontColor": {"solid": {"color": "#9AA6BD"}}}]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [{"color": {"solid": {"color": "#FFFFFF"}}, "labelDisplayUnits": 1}],
+        "categoryLabels": [{"color": {"solid": {"color": "#AEB8CC"}}}]
+      }
+    },
+    "textbox": {
+      "*": {
+        "background": [{"show": false}],
+        "border": [{"show": false}],
+        "dropShadow": [{"show": false}]
+      }
+    },
+    "slicer": {
+      "*": {
+        "items": [{"fontColor": {"solid": {"color": "#E8ECF4"}}, "background": {"solid": {"color": "#16264A"}}}],
+        "header": [{"fontColor": {"solid": {"color": "#E8ECF4"}}}]
+      }
+    },
+    "pivotTable": {
+      "*": {
+        "values": [{"fontColorPrimary": {"solid": {"color": "#E8ECF4"}}, "backColorPrimary": {"solid": {"color": "#16264A"}}, "fontColorSecondary": {"solid": {"color": "#E8ECF4"}}, "backColorSecondary": {"solid": {"color": "#1B2E55"}}}],
+        "columnHeaders": [{"fontColor": {"solid": {"color": "#FFFFFF"}}, "backColor": {"solid": {"color": "#0F1B33"}}}],
+        "rowHeaders": [{"fontColor": {"solid": {"color": "#E8ECF4"}}, "backColor": {"solid": {"color": "#16264A"}}}],
+        "grid": [{"gridHorizontalColor": {"solid": {"color": "#26406B"}}, "gridVerticalColor": {"solid": {"color": "#26406B"}}, "outlineColor": {"solid": {"color": "#26406B"}}}]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "values": [{"fontColorPrimary": {"solid": {"color": "#E8ECF4"}}, "backColorPrimary": {"solid": {"color": "#16264A"}}, "fontColorSecondary": {"solid": {"color": "#E8ECF4"}}, "backColorSecondary": {"solid": {"color": "#1B2E55"}}}],
+        "columnHeaders": [{"fontColor": {"solid": {"color": "#FFFFFF"}}, "backColor": {"solid": {"color": "#0F1B33"}}}],
+        "grid": [{"gridHorizontalColor": {"solid": {"color": "#26406B"}}, "gridVerticalColor": {"solid": {"color": "#26406B"}}, "outlineColor": {"solid": {"color": "#26406B"}}}]
+      }
+    }
+  }
+}
